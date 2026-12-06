@@ -4143,7 +4143,7 @@ function dressGame(level,outfit){ return new Promise(resolve=>{ const L=level?1:
 // ---------------------------------------------------------------- Vinny's 3 o'clock dinner ----------------------------------------------------------------
 // Upstairs, after everyone has said hi. Dad goes to the hall closet for the big gray scoop with Vinny spinning circles around him.
 // Cam races Dad back to the bowl without getting bowled over, then gets Vinny to sit. Vinny inhales it.
-const FEED={CLOSET:[232,190],BOWL_N:[478,166],VB:[489,150],GOAL:[468,152]};
+const FEED={CLOSET:[232,201],BOWL_N:[478,166],VB:[489,150],GOAL:[468,152]};
 function feedExtra(st){ // the scoop in Dad's hand, food in the south bowl
   return [{get sortY(){ return NPC.nick.y+2; }, draw(ox,oy){ if(!st.scoop) return; const n=NPC.nick, s=n.dir==='left'?-1:1, x=Math.round(n.x+s*6-ox), y=Math.round(n.y-12-oy-(st.lift||0));
       ctx.fillStyle='#2e2838'; ctx.fillRect(x-3,y-1,8,6); ctx.fillStyle='#9aa0a8'; ctx.fillRect(x-2,y,6,4); ctx.fillStyle='#c4c8cc'; ctx.fillRect(x-2,y,6,1); ctx.fillStyle='#7a8088'; ctx.fillRect(x+s*4,y+1,3,2); if(st.full){ ctx.fillStyle='#8a5a2c'; ctx.fillRect(x-1,y-1,4,2); } } },
